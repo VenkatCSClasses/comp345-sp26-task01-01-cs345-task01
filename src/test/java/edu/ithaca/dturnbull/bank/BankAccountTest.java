@@ -43,7 +43,7 @@ class BankAccountTest {
         assertFalse( BankAccount.isEmailValid("aabc.def@mail#archive.com"));
         assertFalse( BankAccount.isEmailValid("abc.def@mail"));
         assertFalse( BankAccount.isEmailValid("abc.def@mail..com"));
-        
+        assertFalse( BankAccount.isEmailValid("abc.def@mail..@com"));
         
     }
         
